@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registo | Tumacaffe</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <a class="logotipo" href="index.html">Tumacaffe</a>
+        <nav class="menu-navegacao" aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="sobre-nos.html">Sobre nós</a>
+            <a href="produtos.html">Serviços</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="contactos.html">Contactos</a>
+        </nav>
+        <form class="pesquisa-cabecalho" action="produtos.html" method="get">
+            <input type="search" name="pesquisa" aria-label="Pesquisar no menu" placeholder="Pesquisar café, bolo...">
+            <button type="submit">Buscar</button>
+        </form>
+        <div class="acoes-cabecalho">
+            <a class="botao-login" href="login.html">Entrar</a>
+            <a class="botao-registo" href="registo.html">Registar</a>
+        </div>
+    </header>
+
+    <main class="seccao-autenticacao">
+        <section class="imagem-autenticacao">
+            <div>
+                <h1>Crie uma conta e fique mais perto dos sabores da casa.</h1>
+                <p>Receba novidades, facilite reservas e acompanhe campanhas especiais da Tumacaffe.</p>
+            </div>
+        </section>
+
+        <section class="painel-autenticacao">
+            <p class="texto-destaque">Novo cliente</p>
+            <h2>Registo</h2>
+            <p>Preencha os dados para criar a sua conta.</p>
+
+            <form class="formulario-autenticacao" action="#" method="post">
+                <div class="linha-formulario">
+                    <div>
+                        <label for="nome-registo">Nome</label>
+                        <input id="nome-registo" name="nome-registo" type="text" placeholder="O seu nome">
+                    </div>
+                    <div>
+                        <label for="telefone-registo">Telefone</label>
+                        <input id="telefone-registo" name="telefone-registo" type="tel" placeholder="+244 9xx xxx xxx">
+                    </div>
+                </div>
+
+                <label for="email-registo">Email</label>
+                <input id="email-registo" name="email-registo" type="email" placeholder="exemplo@email.com">
+
+                <label for="interesse-registo">Interesse principal</label>
+                <select id="interesse-registo" name="interesse-registo">
+                    <option>Cafés especiais</option>
+                    <option>Brunch e pequeno-almoço</option>
+                    <option>Pastelaria e encomendas</option>
+                    <option>Eventos pequenos</option>
+                </select>
+
+                <label for="senha-registo">Palavra-passe</label>
+                <input id="senha-registo" name="senha-registo" type="password" placeholder="Crie uma palavra-passe">
+
+                <button class="botao-principal" type="submit">Criar conta</button>
+            </form>
+
+            <p class="texto-alternativo">Já tem conta? <a href="login.html">Entrar</a></p>
+        </section>
+    </main>
+</body>
+</html>

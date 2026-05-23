@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Tumacaffe</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <a class="logotipo" href="index.html">Tumacaffe</a>
+        <nav class="menu-navegacao" aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="sobre-nos.html">Sobre nós</a>
+            <a href="produtos.html">Serviços</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="contactos.html">Contactos</a>
+        </nav>
+        <form class="pesquisa-cabecalho" action="produtos.html" method="get">
+            <input type="search" name="pesquisa" aria-label="Pesquisar no menu" placeholder="Pesquisar café, bolo...">
+            <button type="submit">Buscar</button>
+        </form>
+        <div class="acoes-cabecalho">
+            <a class="botao-login" href="login.html">Entrar</a>
+            <a class="botao-registo" href="registo.html">Registar</a>
+        </div>
+    </header>
+
+    <main class="seccao-autenticacao">
+        <section class="imagem-autenticacao">
+            <div>
+                <h1>Entre e continue a sua experiência Tumacaffe.</h1>
+                <p>Acompanhe reservas, guarde produtos favoritos e receba promoções personalizadas.</p>
+            </div>
+        </section>
+
+        <section class="painel-autenticacao">
+            <p class="texto-destaque">Área do cliente</p>
+            <h2>Entrar</h2>
+            <p>Use os seus dados para aceder à conta Tumacaffe.</p>
+
+            <form class="formulario-autenticacao" action="#" method="post">
+                <label for="email-login">Email</label>
+                <input id="email-login" name="email-login" type="email" placeholder="exemplo@email.com">
+
+                <label for="senha-login">Palavra-passe</label>
+                <input id="senha-login" name="senha-login" type="password" placeholder="Digite a sua palavra-passe">
+
+                <button class="botao-principal" type="submit">Entrar na conta</button>
+            </form>
+
+            <p class="texto-alternativo">Ainda não tem conta? <a href="registo.html">Criar registo</a></p>
+        </section>
+    </main>
+</body>
+</html>
